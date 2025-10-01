@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1759325771 source:c:\users\youcode\desktop\sas_prj_final\client.c
+	<string.h>
+	<stdio.h>
+	"client.h"
+
+1759325789 c:\users\youcode\desktop\sas_prj_final\client.h
+
+1759337026 source:c:\users\youcode\desktop\sas_prj_final\main.c
+	<stdio.h>
+	<stdlib.h>
+	"client.h"
+	"produit.h"
+
+1759278632 c:\users\youcode\desktop\sas_prj_final\produit.h
+
+1759334019 source:c:\users\youcode\desktop\sas_prj_final\produit.c
+	"produit.h"
+	"string.h"
+
